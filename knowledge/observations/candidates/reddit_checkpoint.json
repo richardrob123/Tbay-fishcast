@@ -1068,10 +1068,14 @@
    [
     1795459860,
     1795650490
+   ],
+   [
+    1795459860,
+    1796424337
    ]
   ],
-  "kept": 596,
-  "scanned": 823890
+  "kept": 598,
+  "scanned": 826713
  },
  "ThunderBay:posts": {
   "done_windows": [
@@ -2222,10 +2226,14 @@
    [
     1793987719,
     1795650483
+   ],
+   [
+    1793987719,
+    1796424326
    ]
   ],
-  "kept": 67,
-  "scanned": 41406
+  "kept": 68,
+  "scanned": 41784
  },
  "northernontario:comments": {
   "done_windows": [
