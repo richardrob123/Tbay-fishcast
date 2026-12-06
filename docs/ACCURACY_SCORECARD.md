@@ -37,11 +37,11 @@ How the forecast the map ships degrades with lead time. Same far-chain caveats. 
 
 ## Nearshore anchor (Landsat 30 m shore − GLSEA offshore, same-day)
 
-n=67 clear scenes · shore-warm **+1.00 °C** (range -11.77…+10.14). GLSEA (1 km) cannot resolve this nearshore warming; too few scenes to fold into the anchor yet (see OVERNIGHT_ITERATION ADR-020).
+n=68 clear scenes · shore-warm **+0.94 °C** (range -11.77…+10.14). GLSEA (1 km) cannot resolve this nearshore warming; too few scenes to fold into the anchor yet (see OVERNIGHT_ITERATION ADR-020).
 
 ## Offshore cross-check (LSOFS vs GLERL mooring climatology, ADR-034)
 
-n=82 days · mixed-layer model−clim mean **+0.88 °C**, iso-12 depth model−clim mean **+4.8 m** · 0 DIVERGENT day(s). Independent (observed) check that the model's central-basin thermocline isn't grossly misplaced; generous band (2-yr clim vs 1 day).
+n=83 days · mixed-layer model−clim mean **+0.90 °C**, iso-12 depth model−clim mean **+4.8 m** · 0 DIVERGENT day(s). Independent (observed) check that the model's central-basin thermocline isn't grossly misplaced; generous band (2-yr clim vs 1 day).
 
 ## Over-lake wind gate (GFS forecast vs NDBC buoy obs, ADR-032/034)
 
