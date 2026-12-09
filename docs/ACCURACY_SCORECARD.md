@@ -37,7 +37,7 @@ How the forecast the map ships degrades with lead time. Same far-chain caveats. 
 
 ## Nearshore anchor (Landsat 30 m shore − GLSEA offshore, same-day)
 
-n=68 clear scenes · shore-warm **+0.94 °C** (range -11.77…+10.14). GLSEA (1 km) cannot resolve this nearshore warming; too few scenes to fold into the anchor yet (see OVERNIGHT_ITERATION ADR-020).
+n=70 clear scenes · shore-warm **+0.81 °C** (range -11.77…+10.14). GLSEA (1 km) cannot resolve this nearshore warming; too few scenes to fold into the anchor yet (see OVERNIGHT_ITERATION ADR-020).
 
 ## Offshore cross-check (LSOFS vs GLERL mooring climatology, ADR-034)
 
