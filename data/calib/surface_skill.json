@@ -1,6 +1,6 @@
 {
   "source": "data/surface_gate_log.csv",
-  "built_utc": "2026-12-12T08:07:06+00:00",
+  "built_utc": "2026-12-13T06:21:56+00:00",
   "site": "Thunder Bay (LSOFS station 10050, 2.3 km off the waterfront)",
   "truth": "GLSEA/ACSPO satellite SST",
   "n": 1637,
