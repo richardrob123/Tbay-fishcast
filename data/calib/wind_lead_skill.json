@@ -1,6 +1,6 @@
 {
   "source": "data/wind_lead_gate_log.csv",
-  "built_utc": "2026-12-15T12:32:10+00:00",
+  "built_utc": "2026-12-16T07:46:55+00:00",
   "truth": "WELCOME ISLAND (AUT), ECCC station 4061 \u2014 a real anemometer on an island IN Thunder Bay, ~4 km from the LSOFS node the product forecasts at",
   "forecast": "gfs_seamless via Open-Meteo previous-runs (the run the product ships)",
   "scored_quantity": "upwelling DRIVE = trailing 24 h favorable wind-run integral (kt*h) from the product's own wind.favorable_wind_run; favorable axis 270 deg",
@@ -413,7 +413,7 @@
   "era5_reference_audit": {
     "n_days": 188,
     "n_changes": 187,
-    "reference_daily_change_sd_c": 67.849,
+    "reference_daily_change_sd_c": 67.862,
     "insitu_daily_change_sd_c": 84.219,
     "variability_ratio": 0.806,
     "quantity": "wind",
