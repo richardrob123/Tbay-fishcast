@@ -1,155 +1,155 @@
 {
   "source": "data/surface_gate_log.csv",
-  "built_utc": "2026-12-16T23:05:09+00:00",
+  "built_utc": "2026-12-17T20:15:45+00:00",
   "site": "Thunder Bay (LSOFS station 10050, 2.3 km off the waterfront)",
   "truth": "GLSEA/ACSPO satellite SST",
-  "n": 1661,
-  "n_days": 286,
+  "n": 1667,
+  "n_days": 287,
   "window": [
     "2025-05-01",
-    "2026-12-15"
+    "2026-12-16"
   ],
   "block_days_measured": 10,
   "site_check": {
     "usable": true,
-    "n_days": 286,
-    "model_vs_satellite_c": 1.76,
+    "n_days": 287,
+    "model_vs_satellite_c": 1.752,
     "obs_vs_satellite_c": null,
     "reason": "model within 3 C of satellite here (+1.8 C mean) \u2014 the site can ground a product claim (model arm only \u2014 no in-situ observation was supplied to cross-check)"
   },
   "per_lead": {
     "0": {
-      "n": 286,
-      "n_days": 286,
-      "model_mae_c": 2.3854,
-      "model_bias_c": 1.7597,
-      "persist_mae_c": 0.2667,
+      "n": 287,
+      "n_days": 287,
+      "model_mae_c": 2.3784,
+      "model_bias_c": 1.7522,
+      "persist_mae_c": 0.2659,
       "clim_mae_c": 1.3147,
-      "skill_ratio": 10.6182,
+      "skill_ratio": 10.6173,
       "ci95": [
-        8.1859,
-        13.6425
+        8.1947,
+        13.5394
       ],
       "n_blocks": 29,
       "interval_quality": "approximate",
       "days_model_better": 19,
-      "days_model_worse": 267,
-      "sign_test_p": 3.619539911231257e-57,
+      "days_model_worse": 268,
+      "sign_test_p": 1.937530063020248e-57,
       "verdict": "NO BETTER than the baseline",
       "demote": true
     },
     "24": {
-      "n": 283,
-      "n_days": 283,
-      "model_mae_c": 2.4568,
-      "model_bias_c": 1.8045,
-      "persist_mae_c": 0.4591,
+      "n": 284,
+      "n_days": 284,
+      "model_mae_c": 2.4491,
+      "model_bias_c": 1.7972,
+      "persist_mae_c": 0.4578,
       "clim_mae_c": 1.3244,
-      "skill_ratio": 6.4451,
+      "skill_ratio": 6.4429,
       "ci95": [
-        5.1113,
-        8.0955
+        5.1368,
+        8.1113
       ],
       "n_blocks": 29,
       "interval_quality": "approximate",
       "days_model_better": 28,
-      "days_model_worse": 255,
-      "sign_test_p": 5.316537981478761e-47,
+      "days_model_worse": 256,
+      "sign_test_p": 2.9476242813635237e-47,
       "verdict": "NO BETTER than the baseline",
       "demote": true
     },
     "48": {
-      "n": 279,
-      "n_days": 279,
-      "model_mae_c": 2.4419,
-      "model_bias_c": 1.7877,
-      "persist_mae_c": 0.6262,
+      "n": 280,
+      "n_days": 280,
+      "model_mae_c": 2.4341,
+      "model_bias_c": 1.7804,
+      "persist_mae_c": 0.6244,
       "clim_mae_c": 1.3299,
-      "skill_ratio": 4.9147,
+      "skill_ratio": 4.9124,
       "ci95": [
-        3.9439,
-        6.1372
+        3.896,
+        6.125
       ],
       "n_blocks": 28,
       "interval_quality": "approximate",
       "days_model_better": 35,
-      "days_model_worse": 244,
-      "sign_test_p": 9.890661744101466e-40,
+      "days_model_worse": 245,
+      "sign_test_p": 5.648029747696161e-40,
       "verdict": "NO BETTER than the baseline",
       "demote": true
     },
     "72": {
-      "n": 275,
-      "n_days": 275,
-      "model_mae_c": 2.5117,
-      "model_bias_c": 1.8832,
-      "persist_mae_c": 0.7756,
+      "n": 276,
+      "n_days": 276,
+      "model_mae_c": 2.504,
+      "model_bias_c": 1.875,
+      "persist_mae_c": 0.7739,
       "clim_mae_c": 1.3303,
-      "skill_ratio": 4.2432,
+      "skill_ratio": 4.2377,
       "ci95": [
-        3.4272,
-        5.2255
+        3.4181,
+        5.2195
       ],
       "n_blocks": 28,
       "interval_quality": "approximate",
       "days_model_better": 43,
-      "days_model_worse": 232,
-      "sign_test_p": 1.6223732452578276e-32,
+      "days_model_worse": 233,
+      "sign_test_p": 9.599766817735583e-33,
       "verdict": "NO BETTER than the baseline",
       "demote": true
     },
     "96": {
-      "n": 271,
-      "n_days": 271,
-      "model_mae_c": 2.5042,
-      "model_bias_c": 1.932,
-      "persist_mae_c": 0.9154,
+      "n": 272,
+      "n_days": 272,
+      "model_mae_c": 2.4959,
+      "model_bias_c": 1.9239,
+      "persist_mae_c": 0.9131,
       "clim_mae_c": 1.3294,
-      "skill_ratio": 3.7186,
+      "skill_ratio": 3.7139,
       "ci95": [
-        2.9602,
-        4.5992
+        2.9582,
+        4.6127
       ],
       "n_blocks": 28,
       "interval_quality": "approximate",
-      "days_model_better": 50,
+      "days_model_better": 51,
       "days_model_worse": 221,
-      "sign_test_p": 7.985349925219968e-27,
+      "sign_test_p": 2.1417265146492395e-26,
       "verdict": "NO BETTER than the baseline",
       "demote": true
     },
     "120": {
-      "n": 267,
-      "n_days": 267,
-      "model_mae_c": 2.5068,
-      "model_bias_c": 2.0032,
-      "persist_mae_c": 1.0448,
+      "n": 268,
+      "n_days": 268,
+      "model_mae_c": 2.4988,
+      "model_bias_c": 1.9944,
+      "persist_mae_c": 1.0429,
       "clim_mae_c": 1.3307,
-      "skill_ratio": 3.3541,
+      "skill_ratio": 3.347,
       "ci95": [
-        2.6724,
-        4.1078
+        2.6395,
+        4.1063
       ],
       "n_blocks": 27,
       "interval_quality": "approximate",
-      "days_model_better": 53,
+      "days_model_better": 54,
       "days_model_worse": 214,
-      "sign_test_p": 4.1430927714616235e-24,
+      "sign_test_p": 1.0343979955156915e-23,
       "verdict": "NO BETTER than the baseline",
       "demote": true
     }
   },
   "by_upwelling_phase": {
     "neutral": {
-      "n": 1339,
-      "n_days": 283,
-      "model_mae_c": 2.5229,
-      "model_bias_c": 1.9264,
-      "baseline_mae_c": 0.5775,
-      "skill_ratio": 4.3684,
+      "n": 1344,
+      "n_days": 284,
+      "model_mae_c": 2.5147,
+      "model_bias_c": 1.9181,
+      "baseline_mae_c": 0.5764,
+      "skill_ratio": 4.3629,
       "ci95": [
-        3.5408,
-        5.3062
+        3.5647,
+        5.3231
       ],
       "verdict": "NO BETTER than the baseline"
     },
@@ -257,10 +257,10 @@
   },
   "regime_dependence": {
     "upwelling_mae_c": 1.0281,
-    "neutral_mae_c": 2.5229,
-    "ratio": 0.408,
+    "neutral_mae_c": 2.5147,
+    "ratio": 0.409,
     "n_upwelling": 36,
-    "n_neutral": 1339
+    "n_neutral": 1344
   },
   "demote_leads": [],
   "reference_disqualified": {
